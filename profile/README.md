@@ -36,6 +36,8 @@ The name is a choice: **iron**, what lasts, over **vain**, what is done in vain.
 
 ---
 
-<sub>🇧🇷 Construímos software sob medida, SaaS multi-tenant e a infraestrutura por baixo deles. <a href="https://ironvain.com/">Conheça o site</a> ou escreva para contact@ironvain.com.</sub>
+<sub>🇧🇷 Construímos software sob medida, SaaS multi-tenant e a infraestrutura por baixo deles. <a href="https://ironvain.com/">Conheça o site</a> ou escreva para <a href="mailto:contato@ironvain.com">contato@ironvain.com</a>.</sub>
 <br>
 <sub>🇪🇸 Desarrollamos software a medida, SaaS multi-tenant y la infraestructura que corre por debajo. <a href="https://ironvain.com/es/">Visita el sitio</a>.</sub>
+<br><br>
+<sub>IRONVAIN CONSULTORIA EM TI LTDA · CNPJ 70.842.367/0001-38 · Sede fiscal: Curitiba, PR · Operação: Criciúma, SC · <a href="https://ironvain.com/privacidade/">Privacidade</a> · <a href="https://ironvain.com/en/privacy/">Privacy</a></sub>
